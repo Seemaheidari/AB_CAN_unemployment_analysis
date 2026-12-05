@@ -1,0 +1,28 @@
+# Large data files (StatCan pulls can be >1 GB; GitHub rejects >100 MB)
+*.csv
+*.rds
+*.RData
+*.feather
+*.parquet
+data/
+cache/
+# R session / history
+.Rhistory
+.Rapp.history
+.Rproj.user/
+.Ruserdata
+.Renviron
+# renv library (keep the lockfile)
+renv/library/
+renv/local/
+renv/staging/
+# Output
+*.html
+*.pdf
+Rplots.pdf
+figures/
+# macOS
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
